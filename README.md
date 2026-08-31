@@ -1,3 +1,5 @@
+
+
 ![AI Slop detector](assets/readme-banner.webp)
 
 # AI Slop Detector
@@ -69,8 +71,8 @@ That's it. The device will start sliding into the corner of every page you visit
 You'll need [Bun](https://bun.sh) installed. Then:
 
 ```bash
-git clone https://github.com/floriankiem/slob-detector.git
-cd slob-detector
+git clone https://github.com/flornkm/slop-detector.git
+cd slop-detector
 bun install
 bun run dev
 ```
